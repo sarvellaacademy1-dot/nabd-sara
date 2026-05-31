@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Welcome To Shahd's World 💗</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(135deg,#ffd6ec,#ffeaf5,#dff6ff);
+overflow:hidden;
+}
+
+.container{
+text-align:center;
+background:rgba(255,255,255,.75);
+padding:50px;
+border-radius:30px;
+backdrop-filter:blur(10px);
+box-shadow:0 0 30px rgba(255,182,193,.5);
+max-width:700px;
+width:90%;
+}
+
+h1{
+font-size:55px;
+color:#ff4fa0;
+margin-bottom:20px;
+}
+
+#msg{
+font-size:22px;
+line-height:1.8;
+color:#ff6fb5;
+margin-bottom:35px;
+min-height:120px;
+}
+
+button{
+padding:18px 40px;
+font-size:20px;
+border:none;
+border-radius:50px;
+cursor:pointer;
+background:#8fd3ff;
+color:white;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.08);
+}
+
+.heart{
+position:absolute;
+font-size:25px;
+animation:float 8s linear infinite;
+opacity:.6;
+}
+
+@keyframes float{
+from{
+transform:translateY(100vh);
+}
+to{
+transform:translateY(-120px);
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="heart" style="left:10%">💗</div>
+<div class="heart" style="left:30%;animation-delay:2s;">💗</div>
+<div class="heart" style="left:55%;animation-delay:4s;">💗</div>
+<div class="heart" style="left:80%;animation-delay:1s;">💗</div>
+
+<div class="container">
+
+<h1>Welcome To Shahd's World 💗</h1>
+
+<p id="msg">
+This world was created especially for Nabd Sara because she deserves all the love, happiness and beautiful memories. 💗
+</p>
+
+<button onclick="nextMessage()">
+Click Here 💗
+</button>
+
+</div>
+
+<audio id="song" autoplay loop>
+<source src="song.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+
+const messages = [
+
+"You are stronger than you think, and brighter than any difficult day. 💗",
+
+"No matter what happens, you always have the power to rise again and keep shining. 💗",
+
+"Your kindness, courage, and beautiful heart make this world a better place. 💗",
+
+"Never forget that you are loved, valued, and capable of achieving anything you dream of. 💗"
+
+];
+
+let current = 0;
+
+function nextMessage(){
+
+document.getElementById("song").play();
+
+document.getElementById("msg").innerHTML =
+messages[current];
+
+current++;
+
+if(current >= messages.length){
+
+setTimeout(function(){
+
+window.location.href = "letters.html";
+
+},1500);
+
+}
+
+}
+
+</script>
+<audio autoplay loop>
+<source src="song.mp3" type="audio/mpeg">
+</audio>
+</body>
+</html>

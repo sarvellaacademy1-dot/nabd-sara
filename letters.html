@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Letters For Nabd Sara 💗</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    text-align:center;
+    background:linear-gradient(135deg,#ffd6ec,#fff5fa,#dff6ff);
+    overflow:hidden;
+}
+
+h1{
+    color:#ff4fa0;
+    margin-top:40px;
+    font-size:50px;
+}
+
+.box{
+    background:white;
+    width:80%;
+    max-width:700px;
+    margin:30px auto;
+    padding:30px;
+    border-radius:25px;
+    box-shadow:0 0 20px rgba(255,182,193,.4);
+    min-height:120px;
+    font-size:24px;
+    color:#666;
+    line-height:1.8;
+}
+
+button{
+    background:#ff4fa0;
+    color:white;
+    border:none;
+    padding:15px 30px;
+    border-radius:50px;
+    font-size:20px;
+    cursor:pointer;
+    margin:10px;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.heart{
+    position:absolute;
+    font-size:28px;
+    animation:float 8s linear infinite;
+    opacity:.7;
+}
+
+@keyframes float{
+    from{
+        transform:translateY(100vh);
+    }
+    to{
+        transform:translateY(-150px);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="heart" style="left:10%">💗</div>
+<div class="heart" style="left:30%;animation-delay:2s;">💗</div>
+<div class="heart" style="left:50%;animation-delay:4s;">💗</div>
+<div class="heart" style="left:70%;animation-delay:1s;">💗</div>
+<div class="heart" style="left:90%;animation-delay:3s;">💗</div>
+
+<h1>Letters For Nabd Sara 💗</h1>
+
+<div class="box" id="letterBox">
+Choose a letter below 💗
+</div>
+
+<button onclick="showLetter(1)">Letter 1 💌</button>
+<button onclick="showLetter(2)">Letter 2 💌</button>
+<button onclick="showLetter(3)">Letter 3 💌</button>
+
+<script>
+
+function showLetter(num){
+
+if(num==1){
+document.getElementById("letterBox").innerHTML =
+"Never forget that you are stronger than every challenge you face. 💗";
+}
+
+if(num==2){
+document.getElementById("letterBox").innerHTML =
+"Your smile can light up even the darkest days. 💗";
+}
+
+if(num==3){
+document.getElementById("letterBox").innerHTML =
+"You are loved, appreciated, and more special than words can ever describe. 💗";
+}
+
+}
+
+</script>
+<audio autoplay loop>
+<source src="song.mp3" type="audio/mpeg">
+</audio>
+</body>
+</html>
